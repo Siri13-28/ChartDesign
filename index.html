@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Product Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="bg-gray-100 p-6 text-gray-800">
+
+  <h1 class="text-3xl font-bold text-center mb-8">
+    📊 Product Analytics Dashboard
+  </h1>
+
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+    <!-- Category Pie -->
+    <div class="bg-white rounded-xl shadow p-6">
+      <h2 class="text-xl font-semibold mb-4 text-center">Category Distribution</h2>
+      <canvas id="categoryChart"></canvas>
+    </div>
+
+    <!-- Discount Percentage -->
+    <div class="bg-white rounded-xl shadow p-6">
+      <h2 class="text-xl font-semibold mb-4 text-center">Discount Percentage</h2>
+      <canvas id="priceDiscountChart"></canvas>
+    </div>
+
+    <!-- Rating -->
+    <div class="bg-white rounded-xl shadow p-6">
+      <h2 class="text-xl font-semibold mb-4 text-center">Product Rating</h2>
+      <canvas id="ratingChart"></canvas>
+    </div>
+
+    <!-- Stock -->
+    <div class="bg-white rounded-xl shadow p-6">
+      <h2 class="text-xl font-semibold mb-4 text-center">Stock Quantity</h2>
+      <canvas id="stockChart"></canvas>
+    </div>
+
+  </div>
+
+  <!-- Table -->
+  <div class="bg-white rounded-xl shadow p-6 mt-8">
+    <h2 class="text-xl font-semibold mb-4">📋 Product Table</h2>
+
+    <div class="overflow-x-auto">
+      <table class="min-w-full border text-sm">
+        <thead class="bg-gray-800 text-white">
+          <tr>
+            <th class="border px-4 py-2">ID</th>
+            <th class="border px-4 py-2">Title</th>
+            <th class="border px-4 py-2">Category</th>
+            <th class="border px-4 py-2">Price</th>
+            <th class="border px-4 py-2">Discount %</th>
+            <th class="border px-4 py-2">Rating</th>
+            <th class="border px-4 py-2">Stock</th>
+          </tr>
+        </thead>
+        <tbody id="productTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+
+  <script src="./assets/script.js"></script>
+</body>
